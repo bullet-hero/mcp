@@ -52,7 +52,7 @@ builder.Services
             Title = "Bullet Hero MCP",
             Version = ServerVersion(),
             Description = $"Bullet Hero game and level editor bridge, protocol {AgentProtocol.Version}, BH.SDK {SdkVersion.Value}",
-            WebsiteUrl = "https://bullethero.space/",
+            WebsiteUrl = "https://bullethero.vertoker.net/",
             Icons = [new Icon { Source = IconDataUri(), MimeType = "image/png", Sizes = ["64x64"] }],
         };
         options.ServerInstructions = ServerInstructions.Text;

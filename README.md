@@ -1,8 +1,8 @@
 # Bullet Hero MCP
 
-The MCP server of [Bullet Hero](https://bullethero.space/): it lets an AI assistant work in the game's
+The MCP server of [Bullet Hero](https://bullethero.vertoker.net/): it lets an AI assistant work in the game's
 level editor beside the author. User documentation: the "AI assistant" page of the editor docs on
-https://bullethero.space/.
+https://bullethero.vertoker.net/.
 
 A thin MCP server (stdio) that forwards tool calls to the running game's bridge: a loopback TCP
 listener inside the game, one JSON-RPC 2.0 request per line. It reads where the game listens from the
